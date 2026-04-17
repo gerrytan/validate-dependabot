@@ -1038,7 +1038,7 @@
           "minLength": 1
         },
         "vendor": {
-          "description": "Tell Dependabot to vendor dependencies when updating them. Don't use this option if you're using 'gomod'.",
+          "description": "Tell Dependabot to maintain vendored dependencies when updating them. Supported by the 'bundler' and 'gomod' package ecosystems.",
           "type": "boolean"
         },
         "versioning-strategy": {

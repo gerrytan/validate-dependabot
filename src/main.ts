@@ -2,7 +2,7 @@ import * as core from '@actions/core'
 import Ajv, {ErrorObject} from 'ajv'
 import YAML from 'yaml'
 import {readFileSync} from 'fs'
-import schema from './schema/dependabot-2.0.json';
+import schema from './schema/dependabot-2.0.json'
 
 async function run(): Promise<void> {
   try {
